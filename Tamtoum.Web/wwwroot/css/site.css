@@ -1624,6 +1624,351 @@ a {
     .upcoming-featured-image .project-status {
         pointer-events: none;
     }
+
+
+/* =====================================================
+   TM — RESPONSIVE MOBILE REPAIR
+   Desktop styles remain unchanged.
+===================================================== */
+
+/* Prevent horizontal overflow */
+html,
+body {
+    max-width: 100%;
+    overflow-x: clip;
+}
+
+img,
+video {
+    max-width: 100%;
+}
+
+/* TABLET */
+@media (max-width: 991px) {
+
+    .hero-container {
+        grid-template-columns: 1fr 1fr;
+        gap: 35px;
+        min-height: auto;
+    }
+
+    .about-container {
+        grid-template-columns: 1fr 2fr;
+        gap: 35px;
+    }
+
+    .expertise-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .project-header {
+        grid-template-columns: 1fr 1fr;
+        gap: 25px;
+    }
+}
+
+/* MOBILE */
+@media (max-width: 767px) {
+
+    /* GENERAL */
+    .container {
+        width: calc(100% - 36px);
+        max-width: 100%;
+    }
+
+    /* HERO */
+    .hero-container {
+        display: flex;
+        flex-direction: column;
+        align-items: stretch;
+        gap: 35px;
+        padding-top: 65px;
+        padding-bottom: 55px;
+    }
+
+    .hero-content {
+        max-width: 100%;
+    }
+
+    .hero h1 {
+        font-size: clamp(2.5rem, 10vw, 3.5rem);
+        line-height: 1.12;
+    }
+
+    .hero-content > p {
+        font-size: .92rem;
+    }
+
+    .hero-details {
+        margin-top: 30px;
+        gap: 12px;
+    }
+
+    .hero-image {
+        width: 100%;
+        padding: 10px;
+    }
+
+    .hero-image-frame {
+        width: 100%;
+        max-width: 100%;
+        min-width: 0;
+        flex: 1 1 auto;
+        padding: 8px;
+        overflow: hidden;
+    }
+
+        .hero-image-frame img {
+            width: 100%;
+            height: auto;
+            max-height: 350px;
+            aspect-ratio: 4 / 3;
+            object-fit: cover;
+        }
+
+    /* ABOUT */
+    .about-section {
+        padding: 65px 0;
+    }
+
+    .about-container {
+        display: flex;
+        flex-direction: column;
+        align-items: stretch;
+        gap: 25px;
+    }
+
+    .about-content {
+        width: 100%;
+    }
+
+        .about-content h2 {
+            font-size: clamp(2rem, 8vw, 2.8rem);
+            line-height: 1.2;
+        }
+
+        .about-content p {
+            font-size: .94rem;
+            line-height: 1.85;
+        }
+
+        .about-content .hero-image-frame {
+            margin-top: 25px;
+        }
+
+    /* PORTFOLIO HEADING */
+    .portfolio-section {
+        padding: 70px 0;
+    }
+
+    .portfolio-heading {
+        display: flex;
+        flex-direction: column;
+        align-items: stretch;
+        gap: 25px;
+        margin-bottom: 45px;
+    }
+
+    .portfolio-heading-text {
+        width: 100%;
+        flex: none;
+    }
+
+    .portfolio-heading h2 {
+        font-size: clamp(2.2rem, 9vw, 3rem);
+    }
+
+    .portfolio-heading > .hero-image-frame {
+        width: 100%;
+        max-width: 100%;
+        min-width: 0;
+        flex: 1 1 auto;
+        margin: 0;
+    }
+
+    .portfolio-heading .hero-image-frame img {
+        width: 100%;
+        height: auto;
+        aspect-ratio: 16 / 9;
+        object-fit: cover;
+    }
+
+    /* PROJECT INFORMATION */
+    .project-card {
+        margin-bottom: 60px;
+        padding-bottom: 40px;
+    }
+
+    .project-header {
+        display: flex;
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 15px;
+        margin-bottom: 25px;
+    }
+
+        .project-header > div,
+        .project-header > p {
+            width: 100%;
+            max-width: 100%;
+        }
+
+        .project-header h2,
+        .project-title-area h3 {
+            font-size: 2rem;
+            line-height: 1.2;
+        }
+
+    .project-description {
+        font-size: .9rem;
+    }
+
+    /* PROJECT COVER */
+    .project-cover {
+        width: 100%;
+        height: auto;
+        aspect-ratio: 4 / 3;
+        margin-bottom: 20px;
+    }
+
+        .project-cover img {
+            width: 100%;
+            height: 100%;
+            object-fit: contain;
+        }
+
+    /* TECHNOLOGIES */
+    .project-tech,
+    .project-technologies {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 8px;
+    }
+
+    /* PROJECT MEDIA */
+    .project-media-section,
+    .project-media-gallery,
+    .image-gallery,
+    .video-gallery {
+        width: 100%;
+        max-width: 100%;
+        min-width: 0;
+    }
+
+    .media-heading {
+        align-items: flex-start;
+        flex-direction: column;
+        gap: 8px;
+    }
+
+        .media-heading h4 {
+            font-size: 1.4rem;
+        }
+
+    /* IMAGE GALLERY */
+    .main-image-wrapper {
+        width: 100%;
+    }
+
+    .main-image-trigger {
+        display: block;
+        width: 100%;
+        padding: 0;
+    }
+
+    .main-gallery-image {
+        display: block;
+        width: 100%;
+        max-width: 100%;
+        height: auto;
+        max-height: 450px;
+        aspect-ratio: 4 / 3;
+        object-fit: contain;
+    }
+
+    .image-thumbnails {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+        gap: 10px;
+    }
+
+    .image-thumbnail {
+        width: 100%;
+        min-width: 0;
+    }
+
+    .thumbnail-title {
+        font-size: .7rem;
+        overflow-wrap: anywhere;
+    }
+
+    /* VIDEO GALLERY */
+    .video-grid {
+        grid-template-columns: 1fr;
+        gap: 15px;
+    }
+
+    .video-thumbnails {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 10px;
+    }
+
+    .main-gallery-video {
+        width: 100%;
+        height: auto;
+    }
+
+    /* EXPERTISE */
+    .expertise-section {
+        padding: 70px 0;
+    }
+
+    .expertise-grid {
+        grid-template-columns: 1fr;
+        gap: 15px;
+    }
+
+    .expertise-item {
+        min-height: auto;
+        padding: 25px;
+    }
+
+    /* FOOTER */
+    .footer-main {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 25px;
+    }
+
+    .footer-message {
+        text-align: left;
+    }
+
+    .footer-bottom {
+        flex-direction: column;
+        gap: 10px;
+    }
+}
+
+/* SMALL PHONES */
+@media (max-width: 380px) {
+
+    .container {
+        width: calc(100% - 28px);
+    }
+
+    .hero h1 {
+        font-size: 2.35rem;
+    }
+
+    .about-content h2 {
+        font-size: 2rem;
+    }
+
+    .image-thumbnails {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+
 /* =====================================================
    TAMTOUM — MODERN DIGITAL STUDIO
    Design Concept 02
