@@ -1847,6 +1847,56 @@ video {
             }
     }
 
+
+    /* ==========================================
+   HERO LOGO — MOBILE REFINEMENT
+========================================== */
+
+    @media (max-width: 767px) {
+
+        .hero-image {
+            width: 100%;
+            max-width: 340px;
+            margin-inline: auto;
+            padding: 8px;
+        }
+
+        .hero-logo-frame {
+            width: 100%;
+            min-height: 0;
+            height: auto;
+            padding: 15px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            overflow: hidden;
+            background: #263D5B;
+            border-radius: 12px;
+        }
+
+            .hero-logo-frame::before {
+                inset: -5px 5px 5px -5px;
+            }
+
+            .hero-logo-frame img {
+                display: block;
+                width: 100%;
+                max-width: 190px;
+                height: auto;
+                max-height: 150px;
+                aspect-ratio: auto;
+                object-fit: contain;
+                margin: auto;
+            }
+
+        .hero-image-label {
+            padding-top: 12px;
+            font-size: 9px;
+            letter-spacing: .07em;
+            gap: 10px;
+        }
+    }
+
     /* PROJECT INFORMATION */
     .project-card {
         margin-bottom: 60px;
