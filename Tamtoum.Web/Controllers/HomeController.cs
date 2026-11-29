@@ -109,7 +109,7 @@ namespace TamToum.Web.Controllers
 		//          new PortfolioProjectViewModel
 		//	{
 		//		Number = "01",
-		//		Title = "Tm Jewels",
+		//		Title = "Tamtoum Jewels",
 		//		Category = "E-COMMERCE PLATFORM",
 
 		//		Description =
@@ -156,7 +156,7 @@ namespace TamToum.Web.Controllers
 		//			{
 		//				Title = "Admin Dashboard & Order Management",
 		//				Url = "/Videos/AdminDashboard.mp4",
-		//				Poster = "/Images/Projects/tm-dashboard.jpg"
+		//				Poster = "/Images/Projects/Tamtoum-dashboard.jpg"
 		//			}
 		//		},
 

@@ -1627,7 +1627,7 @@ a {
 
 
 /* =====================================================
-   TM — RESPONSIVE MOBILE REPAIR
+   Tamtoum — RESPONSIVE MOBILE REPAIR
    Desktop styles remain unchanged.
 ===================================================== */
 
@@ -1756,41 +1756,95 @@ video {
             margin-top: 25px;
         }
 
-    /* PORTFOLIO HEADING */
-    .portfolio-section {
-        padding: 70px 0;
-    }
+
+    /* ==========================================
+   SELECTED WORK — EDITORIAL LAYOUT
+========================================== */
 
     .portfolio-heading {
-        display: flex;
-        flex-direction: column;
-        align-items: stretch;
-        gap: 25px;
-        margin-bottom: 45px;
+        display: grid;
+        grid-template-columns: 0.85fr 1.15fr;
+        align-items: center;
+        gap: 55px;
+        margin-bottom: 65px;
     }
 
     .portfolio-heading-text {
-        width: 100%;
-        flex: none;
+        min-width: 0;
     }
 
     .portfolio-heading h2 {
-        font-size: clamp(2.2rem, 9vw, 3rem);
+        font-size: clamp(2.5rem, 4vw, 3.8rem);
+        line-height: 1.15;
+        margin-top: 20px;
     }
 
     .portfolio-heading > .hero-image-frame {
         width: 100%;
-        max-width: 100%;
         min-width: 0;
-        flex: 1 1 auto;
+        min-height: 0;
         margin: 0;
     }
 
-    .portfolio-heading .hero-image-frame img {
-        width: 100%;
-        height: auto;
-        aspect-ratio: 16 / 9;
-        object-fit: cover;
+        .portfolio-heading > .hero-image-frame img {
+            display: block;
+            width: 100%;
+            height: auto;
+            object-fit: contain;
+        }
+
+    /* ==========================================
+   SELECTED WORK — MOBILE
+========================================== */
+
+    @media (max-width: 767px) {
+
+        .portfolio-section {
+            padding: 60px 0;
+        }
+
+        .portfolio-heading {
+            display: grid;
+            grid-template-columns: 0.9fr 1.1fr;
+            align-items: center;
+            gap: 12px;
+            margin-bottom: 40px;
+        }
+
+        .portfolio-heading-text {
+            min-width: 0;
+        }
+
+        .portfolio-heading .section-kicker {
+            font-size: 9px;
+            letter-spacing: 1.3px;
+            gap: 6px;
+        }
+
+            .portfolio-heading .section-kicker > span {
+                width: 14px;
+            }
+
+        .portfolio-heading h2 {
+            font-size: clamp(1.5rem, 5.5vw, 2.1rem);
+            line-height: 1.18;
+            margin-top: 14px;
+        }
+
+        .portfolio-heading > .hero-image-frame {
+            width: 100%;
+            min-width: 0;
+            min-height: 0;
+            padding: 5px;
+            margin: 0;
+        }
+
+            .portfolio-heading > .hero-image-frame img {
+                width: 100%;
+                height: auto;
+                max-height: none;
+                object-fit: contain;
+            }
     }
 
     /* PROJECT INFORMATION */
@@ -1968,6 +2022,130 @@ video {
         grid-template-columns: repeat(2, minmax(0, 1fr));
     }
 }
+
+
+/* ==========================================
+   ABOUT — EDITORIAL SPLIT LAYOUT
+========================================== */
+
+.about-section {
+    padding: 100px 0;
+    background: var(--ivory);
+}
+
+.about-container {
+    display: grid;
+    grid-template-columns: 0.9fr 1.1fr;
+    align-items: center;
+    gap: 65px;
+}
+
+.about-content {
+    width: 100%;
+    min-width: 0;
+}
+
+    .about-content .section-kicker {
+        margin-bottom: 30px;
+    }
+
+    .about-content h2 {
+        max-width: 500px;
+        color: var(--navy);
+        font-size: clamp(2.5rem, 4vw, 3.7rem);
+        line-height: 1.15;
+        font-weight: 800;
+        margin: 0 0 25px;
+    }
+
+        .about-content h2 span {
+            color: var(--blue);
+        }
+
+    .about-content p {
+        max-width: 450px;
+        color: #697789;
+        font-size: 1rem;
+        line-height: 1.9;
+        margin: 0;
+    }
+
+.about-image {
+    width: 100%;
+    min-width: 0;
+}
+
+    .about-image .hero-image-frame {
+        width: 100%;
+        min-width: 0;
+        margin: 0;
+    }
+
+        .about-image .hero-image-frame img {
+            display: block;
+            width: 100%;
+            height: auto;
+            object-fit: contain;
+        }
+
+/* ==========================================
+   ABOUT — MOBILE
+========================================== */
+
+@media (max-width: 767px) {
+
+    .about-section {
+        padding: 55px 0;
+    }
+
+    .about-container {
+        display: grid;
+        grid-template-columns: 0.9fr 1.1fr;
+        align-items: center;
+        gap: 12px;
+    }
+
+    .about-content {
+        min-width: 0;
+    }
+
+        .about-content .section-kicker {
+            font-size: 9px;
+            letter-spacing: 1.5px;
+            margin-bottom: 17px;
+        }
+
+        .about-content h2 {
+            font-size: clamp(1.45rem, 5.5vw, 2rem);
+            line-height: 1.18;
+            margin-bottom: 15px;
+            overflow-wrap: break-word;
+        }
+
+        .about-content p {
+            font-size: 12px;
+            line-height: 1.75;
+        }
+
+    .about-image {
+        min-width: 0;
+    }
+
+        .about-image .hero-image-frame {
+            width: 100%;
+            min-height: 0;
+            padding: 6px;
+            overflow: hidden;
+        }
+
+            .about-image .hero-image-frame img {
+                width: 100%;
+                height: auto;
+                max-height: none;
+                object-fit: contain;
+            }
+}
+
 
 /* =====================================================
    TAMTOUM — MODERN DIGITAL STUDIO
