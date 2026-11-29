@@ -1,0 +1,21 @@
+name: Auto Deploy to Oracle Cloud
+
+on:
+  push:
+    branches: [ "main", "master" ]
+
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Deploy latest code to Oracle VM
+        uses: appleboy/ssh-action@v1.2.0
+        with:
+          host: ${{ secrets.ORACLE_HOST }}
+          username: ubuntu
+          key: ${{ secrets.ORACLE_SSH_KEY }}
+          script: |
+            cd /var/www/portfolio
+            git pull
+            dotnet publish /var/www/portfolio/Tamtoum.Web -c Release -o /var/www/portfolio/publish
+            sudo systemctl restart portfolio
