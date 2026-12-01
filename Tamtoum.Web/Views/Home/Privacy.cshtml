@@ -3,4 +3,31 @@
 }
 <h1>@ViewData["Title"]</h1>
 
-<p>Use this page to detail your site's privacy policy.</p>
+@{
+    ViewData["Title"] = "Privacy Policy";
+}
+
+<section class="legal-page" style="padding: 100px 0; background: var(--white);">
+    <div class="container" style="max-width: 780px;">
+        <div class="section-kicker" style="margin-bottom: 16px;">
+            <span></span> LEGAL
+        </div>
+        <h1 style="color: var(--navy); font-size: clamp(2rem, 4vw, 3rem); margin-bottom: 10px;">Privacy Policy</h1>
+        <p style="color: var(--muted); font-size: 0.85rem; margin-bottom: 40px;">Last Updated: December 2026</p>
+
+        <h3>1. Overview</h3>
+        <p>TamToum ("we," "our," or "us") respects your privacy. This website is an independent software development portfolio showcasing selected work and upcoming digital projects.</p>
+
+        <h3>2. Information We Collect</h3>
+        <p>We do not use invasive tracking cookies or sell visitor data. If you contact us via email or social media, we only collect the information you voluntarily provide (such as your name, email address, and project details) in order to respond to your inquiry.</p>
+
+        <h3>3. How We Use Your Information</h3>
+        <p>Any information you share is used strictly to communicate with you regarding potential software development projects, consultations, or technical questions.</p>
+
+        <h3>4. Third-Party Links</h3>
+        <p>Our website may contain links to external platforms (such as GitHub, LinkedIn, or live project demos). We are not responsible for the privacy practices or content of third-party websites.</p>
+
+        <h3>5. Contact</h3>
+        <p>If you have questions about this Privacy Policy or wish to have your contact details removed from our records, please reach out to us at: <strong>contact@tamtoum.com</strong></p>
+    </div>
+</section>

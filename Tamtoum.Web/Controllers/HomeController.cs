@@ -81,11 +81,11 @@ namespace TamToum.Web.Controllers
 	new PortfolioImageViewModel { Title = "Product Customization", Url = "/Images/Projects/customization.png" },
 	new PortfolioImageViewModel { Title = "Manage Products Dashboard", Url = "/Images/Projects/ManageProduct.png" },
 	new PortfolioImageViewModel { Title = "Create New Product", Url = "/Images/Projects/CreateProduct.png" },
-	new PortfolioImageViewModel { Title = "Product Details Page", Url = "/Images/Projects/Products.png" },
-		new PortfolioImageViewModel { Title = "Product Details Page", Url = "/Images/Projects/Categories.png" },
+	new PortfolioImageViewModel { Title = "Product Catalog & Details", Url = "/Images/Projects/Products.png" },
+		new PortfolioImageViewModel { Title = "Category Management", Url = "/Images/Projects/Categories.png" },
 	new PortfolioImageViewModel { Title = "Homepage Slider Management", Url = "/Images/Projects/Sliders.png" },
-		new PortfolioImageViewModel { Title = "Homepage Slider Management", Url = "/Images/Projects/Filter.png" },
-			new PortfolioImageViewModel { Title = "Homepage Slider Management", Url = "/Images/Projects/Search.png" },
+		new PortfolioImageViewModel { Title = "Dynamic Product Filtering", Url = "/Images/Projects/Filter.png" },
+			new PortfolioImageViewModel { Title = " Live Product Search", Url = "/Images/Projects/Search.png" },
 				//new PortfolioImageViewModel { Title = "Collections Showcase", Url = "/Images/Projects/Collection.png" },
 	new PortfolioImageViewModel { Title = "Customer Reviews", Url = "/Images/Projects/Reviews.png" },
 	new PortfolioImageViewModel { Title = "Order Confirmation", Url = "/Images/Projects/OConfirmation.png" },
@@ -232,7 +232,12 @@ namespace TamToum.Web.Controllers
             return View();
         }
 
-        [ResponseCache(Duration = 0, Location = ResponseCacheLocation.None, NoStore = true)]
+
+		public IActionResult Terms()
+		{
+			return View();
+		}
+		[ResponseCache(Duration = 0, Location = ResponseCacheLocation.None, NoStore = true)]
         public IActionResult Error()
         {
             return View(new ErrorViewModel { RequestId = Activity.Current?.Id ?? HttpContext.TraceIdentifier });

@@ -5,6 +5,7 @@
 }
 
 
+
 <link rel="stylesheet" href="css/Footer.css">
 
 
@@ -426,8 +427,6 @@ else
 ========================================== -->
 <!-- WHAT WE BUILD SECTION -->
 
-
-<!-- UPCOMING PROJECTS -->
 <section class="expertise-section upcoming-section"
          id="upcoming-projects"
          data-image-gallery>
@@ -464,13 +463,9 @@ else
                 <img src="~/Images/Projects/Luxury Jewelry Tools E-Commerce Homepage.png"
                      data-gallery-image
                      data-image-src="@Url.Content("~/Images/Projects/Luxury Jewelry Tools E-Commerce Homepage.png")"
-                     alt="Jewelry Tools E-Commerce Homepage"
+                     alt="Luxury Jewelry Tools E-Commerce Platform"
                      asp-append-version="true" />
 
-              @*   <img src="~/Images/Projects/Luxury Jewelry Tools E-Commerce Homepage.png"
-                     alt="Featured upcoming TamToum project"
-                     asp-append-version="true" />
- *@
                 <div class="project-status">
                     <span></span>
                     IN DEVELOPMENT
@@ -478,13 +473,13 @@ else
 
                 <div class="featured-project-overlay">
 
-                    <span>FEATURED PROJECT / 01</span>
+                    <span>FEATURED PROJECT / 02</span>
 
-                    <h3>Next Luxury Jewelery Tools Website</h3>
+                    <h3>Luxury Jewelry Tools E-Commerce Platform</h3>
 
                     <p>
-                       Coming Soon Our Next Project 
-                       Jewelery Tools full stack Online Web
+                        A full-stack e-commerce platform built for precision jewelry tools,
+                        featuring detailed product catalogs, secure checkout, and streamlined inventory management.
                     </p>
 
                 </div>
@@ -492,7 +487,7 @@ else
             </div>
 
             <div class="featured-project-footer">
-                <span>AN UPCOMING DIGITAL EXPERIENCE</span>
+                <span>UPCOMING DIGITAL EXPERIENCES</span>
                 <span>02 — 04</span>
             </div>
 
@@ -508,7 +503,7 @@ else
                     <img src="~/Images/Projects/Screenshot 2026-11-19 175221.png"
                          data-gallery-image
                          data-image-src="@Url.Content("~/Images/Projects/Screenshot 2026-11-19 175221.png")"
-                         alt="Online Clothing Store"
+                         alt="Modern Apparel & Clothing Store"
                          asp-append-version="true" />
                     <span class="project-status small-status">
                         <span></span>
@@ -520,14 +515,14 @@ else
                 <div class="upcoming-card-content">
 
                     <span class="upcoming-project-category">
-                        COMING SOON
+                        E-COMMERCE · COMING SOON
                     </span>
 
-                    <h3>Our Next Experience is The Online Clothing Store</h3>
+                    <h3>Modern Apparel &amp; Clothing Store</h3>
 
                     <p>
-                        A brief description of what makes
-                        this project interesting.
+                        A responsive online fashion storefront featuring dynamic size and color filtering,
+                        real-time stock tracking, and a fast mobile checkout.
                     </p>
 
                     <span class="upcoming-project-number">
@@ -545,7 +540,7 @@ else
                     <img src="~/Images/Projects/Screenshot 2026-11-19 175238.png"
                          data-gallery-image
                          data-image-src="@Url.Content("~/Images/Projects/Screenshot 2026-11-19 175238.png")"
-                         alt="Supermarket E-Commerce Website"
+                         alt="Online Supermarket & Grocery Platform"
                          asp-append-version="true" />
                     <span class="project-status small-status">
                         <span></span>
@@ -557,13 +552,14 @@ else
                 <div class="upcoming-card-content">
 
                     <span class="upcoming-project-category">
-                        CUSTOM SOFTWARE
+                        CUSTOM SOFTWARE · COMING SOON
                     </span>
 
-                    <h3>Forth Project Name</h3>
+                    <h3>Online Supermarket &amp; Grocery Platform</h3>
 
                     <p>
-                        Welcome To SuperMarket Sotre
+                        A full-stack digital grocery store designed for effortless daily shopping,
+                        complete with smart category search, multi-item cart management, and order tracking.
                     </p>
 
                     <span class="upcoming-project-number">
@@ -580,8 +576,83 @@ else
 
 </section>
 
+<!-- =====================================================
+     CONTACT / PROJECT INQUIRY SECTION
+===================================================== -->
+@{
+    var emailUser = "tamtoumllc";
+    var emailDomain = "gmail.com";
+    var emailUrl = "mailto:" + emailUser + "@" + emailDomain + "?subject=Project%20Inquiry";
+
+    var waBase = "https:" + "//://whatsapp.com";
+    var waPhone = "9613186509";
+    var whatsappUrl = waBase + "?phone=" + waPhone + "&text=Hi%20TamToum";
+}
+<section class="contact-section" id="contact">
+    <div class="container">
+        <div class="contact-card">
+            <div class="section-kicker">
+                <span></span>
+                GET IN TOUCH
+            </div>
+
+            <h2>
+                Have a project in mind?
+                <span>Let's talk.</span>
+            </h2>
+
+            <p>
+                Currently open to select software development inquiries, custom web applications,
+                and technical collaborations. Reach out directly to discuss your idea.
+            </p>
+            <div class="contact-actions">
+                <!-- Primary Email Split-Action: Direct Compose + One-Click Copy -->
+                <div class="email-action-group">
+                    <button type="button"
+                            class="btn-primary email-main-btn"
+                            onclick="openEmailCompose()">
+                        Send an Email <span>↗</span>
+                    </button>
+
+                    <button type="button"
+                            class="btn-copy-email"
+                            onclick="copyEmailAddress(this)"
+                            title="Copy email address"
+                            aria-label="Copy email address">
+                        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <rect x="9" y="9" width="13" height="13" rx="2" ry="2"></rect>
+                            <path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path>
+                        </svg>
+                        <span class="copy-label">Copy</span>
+                    </button>
+                </div>
 
 
+                <!-- Sleek Secondary Actions: Direct WhatsApp -->
+                <div class="whatsapp-group">
+                    <!-- Remember to type /9613186509 manually right after wa.me in Visual Studio -->
+                    <a href="https://wa.me"
+                       target="_blank"
+                       rel="noopener noreferrer"
+                       class="btn-whatsapp-sleek">
+                        <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                            <path d="M12.031 6.172c-3.181 0-5.767 2.586-5.768 5.766-.001 1.298.38 2.27 1.019 3.287l-.582 2.128 2.182-.573c.978.58 1.911.928 3.145.929 3.178 0 5.767-2.587 5.768-5.766.001-3.187-2.575-5.77-5.764-5.771zm3.392 8.244c-.144.405-.837.774-1.17.824-.299.045-.677.063-1.092-.069-.252-.08-.575-.187-.988-.365-1.739-.751-2.874-2.502-2.961-2.617-.087-.116-.708-.94-.708-1.793s.448-1.273.607-1.446c.159-.173.346-.217.462-.217l.332.006c.106.005.249-.04.39.298.144.347.491 1.2.534 1.287.043.087.072.188.014.304-.058.116-.087.188-.173.289l-.26.304c-.087.086-.177.18-.076.354.101.174.449.741.964 1.201.662.591 1.221.774 1.394.86s.274.072.376-.043c.101-.116.433-.506.549-.68.116-.173.231-.145.39-.087s1.011.477 1.184.564.289.13.332.202c.045.072.045.419-.1.824zM12 2C6.477 2 2 6.477 2 12c0 1.89.525 3.66 1.438 5.168L2.546 20.2c-.151.512.333.996.845.845l3.032-.892A9.955 9.955 0 0012 22c5.523 0 10-4.477 10-10S17.523 2 12 2z" />
+                        </svg>
+                        <span>LB · +961 3 186 509</span>
+                    </a>
 
+                    <!-- Remember to type /37477994450 manually right after wa.me in Visual Studio -->
+                    <a href="https://wa.me"
+                       target="_blank"
+                       rel="noopener noreferrer"
+                       class="btn-whatsapp-sleek">
+                        <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                            <path d="M12.031 6.172c-3.181 0-5.767 2.586-5.768 5.766-.001 1.298.38 2.27 1.019 3.287l-.582 2.128 2.182-.573c.978.58 1.911.928 3.145.929 3.178 0 5.767-2.587 5.768-5.766.001-3.187-2.575-5.77-5.764-5.771zm3.392 8.244c-.144.405-.837.774-1.17.824-.299.045-.677.063-1.092-.069-.252-.08-.575-.187-.988-.365-1.739-.751-2.874-2.502-2.961-2.617-.087-.116-.708-.94-.708-1.793s.448-1.273.607-1.446c.159-.173.346-.217.462-.217l.332.006c.106.005.249-.04.39.298.144.347.491 1.2.534 1.287.043.087.072.188.014.304-.058.116-.087.188-.173.289l-.26.304c-.087.086-.177.18-.076.354.101.174.449.741.964 1.201.662.591 1.221.774 1.394.86s.274.072.376-.043c.101-.116.433-.506.549-.68.116-.173.231-.145.39-.087s1.011.477 1.184.564.289.13.332.202c.045.072.045.419-.1.824zM12 2C6.477 2 2 6.477 2 12c0 1.89.525 3.66 1.438 5.168L2.546 20.2c-.151.512.333.996.845.845l3.032-.892A9.955 9.955 0 0012 22c5.523 0 10-4.477 10-10S17.523 2 12 2z" />
+                        </svg>
+                        <span>AM · +374 77 994 450</span>
+                    </a>
+                </div>
+            </div>
 
-
+    </div>
+</section>

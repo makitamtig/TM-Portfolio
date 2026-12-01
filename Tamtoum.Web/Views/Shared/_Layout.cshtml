@@ -72,11 +72,19 @@
                        asp-action="WebsiteDevelopment">
                         Services
                     </a>
+
+                    <a asp-controller="Home"
+                       asp-action="Index"
+                       asp-fragment="contact">Contact US</a>
+
                 </div>
 
             </div>
         </nav>
+
     </header>
+
+
 
     <main>
         @RenderBody()
@@ -135,6 +143,9 @@
 
                         <li>
                             <a href="#about">About</a>
+                        </li>
+                        <li>
+                            <a href="#contact">Contact</a>
                         </li>
                     </ul>
 
@@ -253,11 +264,10 @@
 
                 <div class="footer-bottom-links">
 
-                    <a href="#">Privacy Policy</a>
+                <a asp-controller="Home" asp-action="Privacy">Privacy Policy</a>
+                <span></span>
+                <a asp-controller="Home" asp-action="Terms">Terms &amp; Conditions</a>
 
-                    <span></span>
-
-                    <a href="#">Terms & Conditions</a>
 
                 </div>
 

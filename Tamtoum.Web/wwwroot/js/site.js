@@ -426,6 +426,43 @@ document.addEventListener("DOMContentLoaded", function () {
 
 
 
+function openEmailCompose() {
+    const at = String.fromCharCode(64);
+    const slash = String.fromCharCode(47);
+    const email = "tamtoumllc" + at + "gmail.com";
+    const subject = encodeURIComponent("Project Inquiry - TamToum");
+
+    const gmailUrl = "https:" + slash + slash + "://google.com" + slash + "mail" + slash + "?view=cm&fs=1&to=" + email + "&su=" + subject;
+    window.open(gmailUrl, "_blank", "noopener,noreferrer");
+}
+
+function openEmailCompose() {
+    const at = String.fromCharCode(64);
+    const slash = String.fromCharCode(47);
+    const email = "tamtoumllc" + at + "gmail.com";
+    const subject = encodeURIComponent("Project Inquiry - TamToum");
+
+    const gmailUrl = "https:" + slash + slash + "mail.google.com" + slash + "mail" + slash + "?view=cm&fs=1&to=" + email + "&su=" + subject;
+    window.open(gmailUrl, "_blank", "noopener,noreferrer");
+}
+
+//function copyEmailAddress(button) {
+//    const email = "tamtoumllc" + String.fromCharCode(64) + "gmail.com";
+//    navigator.clipboard.writeText(email).then(function () {
+//        const label = button.querySelector(".copy-label");
+//        const originalText = label.textContent;
+//        label.textContent = "Copied!";
+//        button.classList.add("copied");
+
+//        setTimeout(function () {
+//            label.textContent = originalText;
+//            button.classList.remove("copied");
+//        }, 2200);
+//    });
+//}
+
+
+
 //document.addEventListener("DOMContentLoaded", function () {
 
 //    const dialog = document.getElementById("imageLightbox");
