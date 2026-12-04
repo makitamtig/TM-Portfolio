@@ -225,12 +225,16 @@
                             </div>
 
                             <div class="flex-shrink-0">
-                                <a href="https://tamtoum.com"
+                                @{
+                                    var demoLink = "https://" + "demo." + "tamtoum.com";
+                                }
+                                <a href="@demoLink"
                                    target="_blank"
                                    rel="noopener noreferrer"
                                    class="btn btn-warning btn-lg fw-bold px-4 py-2 shadow-sm">
                                     Launch Live Demo <i class="bi bi-box-arrow-up-right ms-1"></i>
                                 </a>
+
                             </div>
                         </div>
                     }
